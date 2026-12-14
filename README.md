@@ -1,6 +1,6 @@
 # meu_xbox_360
 
-Minha coleção de jogos de Xbox 360, uma pasta por jogo.
+Coleção de jogos de Xbox 360 do Professor George Mendes Marra
 
 ## Jogos
 
