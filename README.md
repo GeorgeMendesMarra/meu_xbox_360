@@ -1,5 +1,11 @@
 # meu_xbox_360
 
+![Licença](https://img.shields.io/github/license/GeorgeMendesMarra/meu_xbox_360)
+![Plataforma](https://img.shields.io/badge/plataforma-Xbox%20360-107C10?logo=xbox&logoColor=white)
+![Jogos](https://img.shields.io/badge/jogos-18-blue)
+![Último commit](https://img.shields.io/github/last-commit/GeorgeMendesMarra/meu_xbox_360)
+![Tamanho do repositório](https://img.shields.io/github/repo-size/GeorgeMendesMarra/meu_xbox_360)
+
 Coleção de jogos de Xbox 360 do Professor George Mendes Marra
 
 ## Jogos
