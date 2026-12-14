@@ -17,7 +17,7 @@ Minha coleção de jogos de Xbox 360, uma pasta por jogo.
 - [FIFA 13](./fifa_13/)
 - [Gears of War 3](./gears_of_war_3/)
 - [Need for Speed: Shift 2 Unleashed](./need_for_speed_shift_2_unleashed/)
-- [Star Wars III](./star_wars_III/)
+- [LEGO Star Wars III: The Clone Wars](./star_wars_III/)
 - [Gato de Botas (Puss in Boots) – Kinect](./kinect_puss_in_boots/)
 - [FIFA Street](./fifa_street/)
 - [Naruto Shippuden: Ultimate Ninja Storm 3](./ultimate_ninja_storm_3/)
